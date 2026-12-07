@@ -1,6 +1,6 @@
 ---
 name: release
-description: Ship a release of a small open-source project: pick the semver bump, update the version, build the changelog from git history, verify tests pass, tag and push, and confirm the tag on GitHub. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when a project is ready for v0.1.x / v1.0.0, when the changelog is out of date, or when a tag and the version file disagree.
+description: "Ship a release of a small open-source project: pick the semver bump, update the version, build the changelog from git history, verify tests pass, tag and push, and confirm the tag on GitHub. Works in Claude Code, Codex, and Gemini CLI as a skill, and in ChatGPT or Gemini chat as a pasted playbook. Use when a project is ready for v0.1.x / v1.0.0, when the changelog is out of date, or when a tag and the version file disagree."
 ---
 
 # Release
